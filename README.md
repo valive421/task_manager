@@ -1,6 +1,10 @@
+
 # Task Manager App
 
 A modern, feature-rich Flutter task management application built with Firebase backend and Material Design 3 UI. Stay organized with intuitive task tracking, status management, and daily motivational quotes.
+
+# Demo video
+https://github.com/user-attachments/assets/24f41ce3-5dd2-4508-960f-da16cbdcd019
 
 ## ✨ Features
 
